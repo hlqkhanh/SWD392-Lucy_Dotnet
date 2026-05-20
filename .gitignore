@@ -1,0 +1,5 @@
+**/bin/
+**/obj/
+**/App_Data/users.json
+**/App_Data/DataProtectionKeys/
+*.log

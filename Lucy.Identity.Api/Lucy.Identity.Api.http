@@ -1,0 +1,30 @@
+@Lucy.Identity.Api_HostAddress = http://localhost:5095
+
+POST {{Lucy.Identity.Api_HostAddress}}/api/auth/register
+Content-Type: application/json
+
+{
+  "email": "mentor@lucy.local",
+  "password": "Password123",
+  "displayName": "Lucy Mentor",
+  "role": "Pro",
+  "avatarPersona": "calm-blue"
+}
+
+###
+
+POST {{Lucy.Identity.Api_HostAddress}}/api/auth/login
+Content-Type: application/json
+
+{
+  "email": "mentor@lucy.local",
+  "password": "Password123"
+}
+
+###
+
+GET {{Lucy.Identity.Api_HostAddress}}/api/auth/me
+Accept: application/json
+Authorization: Bearer {{accessToken}}
+
+###
